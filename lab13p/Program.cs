@@ -1,81 +1,133 @@
-﻿// // // Console.WriteLine("=== try-catch: FormatException ===");
+﻿// // // // Console.WriteLine("=== try-catch: FormatException ===");
+
+// // // // try
+// // // // {
+// // // //     Console.Write("Введите число: ");
+// // // //     int number = int.Parse(Console.ReadLine());
+// // // //     Console.WriteLine($"Вы ввели: {number}");
+// // // // }
+// // // // catch (FormatException)
+// // // // {
+// // // //     Console.WriteLine("Ошибка: введено не число!");
+// // // // }
+
+// // // // Console.WriteLine("Программа продолжает работу как ни в чём не бывало");
+
+// // // Console.WriteLine();
+// // // Console.WriteLine("=== ex.Message ===");
 
 // // // try
 // // // {
-// // //     Console.Write("Введите число: ");
-// // //     int number = int.Parse(Console.ReadLine());
-// // //     Console.WriteLine($"Вы ввели: {number}");
+// // //     int[] numbers = { 1, 2, 3 };
+// // //     Console.WriteLine(numbers[10]);
+// // // }
+// // // catch (IndexOutOfRangeException ex)
+// // // {
+// // //     Console.WriteLine($"Произошла ошибка: {ex.Message}");
+// // // }
+
+
+// // // Console.WriteLine();
+// // // Console.WriteLine("=== Несколько catch ===");
+
+// // // Console.Write("Введите делитель: ");
+// // // try
+// // // {
+// // //     int divisor = int.Parse(Console.ReadLine());
+// // //     int result = 100 / divisor;
+// // //     Console.WriteLine($"Результат: {result}");
 // // // }
 // // // catch (FormatException)
 // // // {
-// // //     Console.WriteLine("Ошибка: введено не число!");
+// // //     Console.WriteLine("Ошибка: это не число");
+// // // }
+// // // catch (DivideByZeroException)
+// // // {
+// // //     Console.WriteLine("Ошибка: нельзя делить на ноль");
+// // // }
+// // // catch (Exception ex)
+// // // {
+// // //     Console.WriteLine($"Непредвиденная ошибка: {ex.Message}");
 // // // }
 
-// // // Console.WriteLine("Программа продолжает работу как ни в чём не бывало");
-
 // // Console.WriteLine();
-// // Console.WriteLine("=== ex.Message ===");
+// // Console.WriteLine("=== finally ===");
 
 // // try
 // // {
+// //     Console.WriteLine("Пытаемся выполнить операцию...");
 // //     int[] numbers = { 1, 2, 3 };
-// //     Console.WriteLine(numbers[10]);
+// //     Console.WriteLine(numbers[5]);
 // // }
 // // catch (IndexOutOfRangeException ex)
 // // {
-// //     Console.WriteLine($"Произошла ошибка: {ex.Message}");
+// //     Console.WriteLine($"Ошибка: {ex.Message}");
 // // }
-
+// // finally
+// // {
+// //     Console.WriteLine("Этот блок выполнится в любом случае");
+// // }
 
 // // Console.WriteLine();
-// // Console.WriteLine("=== Несколько catch ===");
+// // Console.WriteLine("=== finally без ошибки ===");
 
-// // Console.Write("Введите делитель: ");
 // // try
 // // {
-// //     int divisor = int.Parse(Console.ReadLine());
-// //     int result = 100 / divisor;
-// //     Console.WriteLine($"Результат: {result}");
+// //     Console.WriteLine("Операция без ошибок");
 // // }
-// // catch (FormatException)
+// // finally
 // // {
-// //     Console.WriteLine("Ошибка: это не число");
-// // }
-// // catch (DivideByZeroException)
-// // {
-// //     Console.WriteLine("Ошибка: нельзя делить на ноль");
-// // }
-// // catch (Exception ex)
-// // {
-// //     Console.WriteLine($"Непредвиденная ошибка: {ex.Message}");
+// //     Console.WriteLine("И здесь finally тоже сработал");
 // // }
 
 // Console.WriteLine();
-// Console.WriteLine("=== finally ===");
+// Console.WriteLine("=== throw ===");
 
 // try
 // {
-//     Console.WriteLine("Пытаемся выполнить операцию...");
-//     int[] numbers = { 1, 2, 3 };
-//     Console.WriteLine(numbers[5]);
+//     double result = CalculateSquareRoot(-5);
+//     Console.WriteLine(result);
 // }
-// catch (IndexOutOfRangeException ex)
+// catch (ArgumentException ex)
 // {
 //     Console.WriteLine($"Ошибка: {ex.Message}");
 // }
-// finally
+
+// double CalculateSquareRoot(double number)
 // {
-//     Console.WriteLine("Этот блок выполнится в любом случае");
+//     if (number < 0)
+//     {
+//         throw new ArgumentException("Число не может быть отрицательным");
+//     }
+//     return Math.Sqrt(number);
 // }
 
-// Console.WriteLine();
-// Console.WriteLine("=== finally без ошибки ===");
+Console.WriteLine();
+Console.WriteLine("=== Собственное исключение ===");
 
-// try
-// {
-//     Console.WriteLine("Операция без ошибок");
-// }
-// finally
-// {
-//     Console.WriteLine("И здесь finally тоже сработал");
-// }
+try
+{
+    Withdraw(1000, 1500);
+}
+catch (NegativeBalanceException ex)
+{
+    Console.WriteLine($"Операция отклонена: {ex.Message}");
+}
+
+Withdraw(1000, 400);
+
+void Withdraw(double balance, double amount)
+{
+    if (amount > balance)
+    {
+        throw new NegativeBalanceException($"Недостаточно средств: на счёте {balance}, а нужно снять {amount}");
+    }
+    Console.WriteLine($"Снято {amount}, остаток {balance - amount}");
+}
+
+class NegativeBalanceException : Exception
+{
+    public NegativeBalanceException(string message) : base(message)
+    {
+    }
+}
