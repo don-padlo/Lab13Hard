@@ -1,0 +1,15 @@
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\bin\Debug\net10.0\lab13p.exe
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\bin\Debug\net10.0\lab13p.deps.json
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\bin\Debug\net10.0\lab13p.runtimeconfig.json
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\bin\Debug\net10.0\lab13p.dll
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\bin\Debug\net10.0\lab13p.pdb
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.AssemblyInfoInputs.cache
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.AssemblyInfo.cs
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.csproj.CoreCompileInputs.cache
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.dll
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\refint\lab13p.dll
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.pdb
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.genruntimeconfig.cache
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\ref\lab13p.dll
+C:\Users\ivady\Documents\Lab13_Hard\lab13p\obj\Debug\net10.0\lab13p.sourcelink.json
