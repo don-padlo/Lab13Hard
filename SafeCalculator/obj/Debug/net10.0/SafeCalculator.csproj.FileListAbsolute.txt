@@ -1,0 +1,15 @@
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.AssemblyInfoInputs.cache
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.AssemblyInfo.cs
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.csproj.CoreCompileInputs.cache
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.sourcelink.json
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\bin\Debug\net10.0\SafeCalculator.exe
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\bin\Debug\net10.0\SafeCalculator.deps.json
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\bin\Debug\net10.0\SafeCalculator.runtimeconfig.json
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\bin\Debug\net10.0\SafeCalculator.dll
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\bin\Debug\net10.0\SafeCalculator.pdb
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.dll
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\refint\SafeCalculator.dll
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.pdb
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\SafeCalculator.genruntimeconfig.cache
+C:\Users\ivady\Documents\Lab13_Hard\SafeCalculator\obj\Debug\net10.0\ref\SafeCalculator.dll
